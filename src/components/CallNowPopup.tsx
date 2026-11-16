@@ -37,10 +37,10 @@ const CallNowPopup = () => {
           Speak with our experts to find the perfect internet & TV plan for your home. No pressure, just great options.
         </p>
 
-        <a href="tel:+18337086855" className="block">
+        <a href="tel:+18443972881" className="block">
           <Button className="w-full gap-2 bg-primary py-6 font-heading text-lg font-bold text-primary-foreground glow-primary hover:bg-primary/90">
             <Phone className="h-5 w-5" />
-            Call (833) 708-6855
+            Call (844) 397-2881
           </Button>
         </a>
 

@@ -8,7 +8,7 @@ import {
   ThumbsUp, Rocket, Users, BadgeCheck, ArrowRight, Star, MapPin, Shield,
 } from "lucide-react";
 
-const PHONE = "(833) 708-6855";
+const PHONE = "(844) 397-2881";
 
 const Index = () => {
   return (
@@ -39,13 +39,13 @@ const Index = () => {
               Compare the best internet, TV & streaming deals in your area. Expert advice, zero pressure — just the right plan for you.
             </p>
             <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-              <a href="tel:+18337086855">
+              <a href="tel:+18443972881">
                 <Button size="lg" className="gap-2 bg-primary px-8 py-6 font-heading text-lg font-bold text-primary-foreground glow-primary hover:bg-primary/90">
                   <Phone className="h-5 w-5" />
                   Call {PHONE}
                 </Button>
               </a>
-              <a href="tel:+18337086855">
+              <a href="tel:+18443972881">
                 <Button size="lg" variant="outline" className="gap-2 border-accent/50 px-8 py-6 font-heading text-accent hover:bg-accent/10">
                   Get Your Free Quote
                 </Button>
@@ -154,7 +154,7 @@ const Index = () => {
           <h2 className="mb-12 text-center font-heading text-3xl font-bold md:text-4xl">How It Works</h2>
           <div className="grid gap-8 md:grid-cols-4">
             {[
-              { step: "1", title: "Call Us", desc: "Dial (833) 708-6855" },
+              { step: "1", title: "Call Us", desc: "Dial (844) 397-2881" },
               { step: "2", title: "Share Your Needs", desc: "Tell us what you're looking for" },
               { step: "3", title: "Get Matched", desc: "We compare 50+ providers for you" },
               { step: "4", title: "Get Connected", desc: "Fast activation, great savings" },
@@ -229,7 +229,7 @@ const Index = () => {
                 { q: "Is Infinity WiFi Connects an internet provider?", a: "No, we are an authorized comparison and retail service. We help you find the best deals from 50+ providers in your area." },
                 { q: "Is there a fee for your service?", a: "No! Our service is completely free for you. We're compensated by the providers, so you pay nothing extra." },
                 { q: "How fast can I get connected?", a: "In most cases, we can have your service activated within 24-48 hours of your call." },
-                { q: "Do you serve my area?", a: "We serve customers in all 50 states. Call us at (833) 708-6855 to check provider availability at your address." },
+                { q: "Do you serve my area?", a: "We serve customers in all 50 states. Call us at (844) 397-2881 to check provider availability at your address." },
                 { q: "Can I bundle internet and TV?", a: "Absolutely! Bundling is one of the best ways to save. We'll help you find the perfect combo for your needs." },
               ].map((faq, i) => (
                 <AccordionItem key={i} value={`faq-${i}`} className="border-border/50">

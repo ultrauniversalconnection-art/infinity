@@ -46,7 +46,7 @@ const BundlesPage = () => (
                 <p className="mb-6 flex items-center justify-center gap-1 text-sm font-semibold text-accent">
                   <BadgePercent className="h-4 w-4" /> {b.savings}
                 </p>
-                <a href="tel:+18337086855">
+                <a href="tel:+18443972881">
                   <Button className="w-full gap-2 bg-primary text-primary-foreground hover:bg-primary/90">
                     <Phone className="h-4 w-4" /> Get This Bundle
                   </Button>

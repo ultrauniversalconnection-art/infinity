@@ -27,9 +27,9 @@ const NotFound = () => {
                 <Home className="h-4 w-4" /> Back to Home
               </Button>
             </Link>
-            <a href="tel:+18337086855">
+            <a href="tel:+18443972881">
               <Button size="lg" variant="outline" className="gap-2 border-accent/50 font-heading text-accent hover:bg-accent/10">
-                <Phone className="h-4 w-4" /> Call (833) 708-6855
+                <Phone className="h-4 w-4" /> Call (844) 397-2881
               </Button>
             </a>
           </div>

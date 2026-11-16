@@ -22,7 +22,7 @@ const ContactPage = () => (
       <div className="container mx-auto px-4">
         <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
           {[
-            { icon: Phone, title: "Phone", info: "(833) 708-6855", sub: "Mon–Sun, 8AM–10PM EST", href: "tel:+18337086855" },
+            { icon: Phone, title: "Phone", info: "(844) 397-2881", sub: "Mon–Sun, 8AM–10PM EST", href: "tel:+18443972881" },
             { icon: Mail, title: "Email", info: "support@infinitywificonnects.com", sub: "Response within 24 hours", href: "mailto:support@infinitywificonnects.com" },
             { icon: Clock, title: "Hours", info: "Mon — Sun", sub: "8:00 AM — 10:00 PM EST" },
             { icon: MapPin, title: "Office", info: "United States", sub: "Serving all 50 states" },

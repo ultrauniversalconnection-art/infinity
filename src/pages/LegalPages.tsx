@@ -27,7 +27,7 @@ export const DisclaimerPage = () => (
     <p>Infinity WiFi Connects is an authorized retailer and comparison service for internet, TV, and streaming providers. We are not the service provider.</p>
     <p>All prices, packages, promotions, and availability are subject to change without notice and may vary by location. The information presented on this website is for general informational purposes only.</p>
     <p>While we strive to keep information accurate and up to date, we make no guarantees about the completeness, accuracy, or reliability of any information on this site.</p>
-    <p>Service availability, speeds, and pricing are determined by individual providers and may differ from what is displayed. Contact us at (833) 708-6855 for the most current offers and availability in your area.</p>
+    <p>Service availability, speeds, and pricing are determined by individual providers and may differ from what is displayed. Contact us at (844) 397-2881 for the most current offers and availability in your area.</p>
   </LegalPage>
 );
 
@@ -41,7 +41,7 @@ export const PrivacyPolicyPage = () => (
     <h2>Information Sharing</h2>
     <p>We may share your information with service providers to fulfill your requests. We do not sell your personal information to third parties.</p>
     <h2>Contact</h2>
-    <p>For questions about this policy, contact us at (833) 708-6855 or support@infinitywificonnects.com.</p>
+    <p>For questions about this policy, contact us at (844) 397-2881 or support@infinitywificonnects.com.</p>
   </LegalPage>
 );
 
@@ -60,7 +60,7 @@ export const TermsPage = () => (
 export const RefundPolicyPage = () => (
   <LegalPage title="Refund Policy" seoTitle="Refund Policy — Infinity WiFi Connects" description="Refund Policy for Infinity WiFi Connects." path="/refund-policy">
     <p>Infinity WiFi Connects provides a free comparison and recommendation service. As we do not charge customers directly for our services, refund requests should be directed to your service provider.</p>
-    <p>If you have billing questions or disputes related to your internet or TV service, please contact your provider directly or call us at (833) 708-6855 for assistance.</p>
+    <p>If you have billing questions or disputes related to your internet or TV service, please contact your provider directly or call us at (844) 397-2881 for assistance.</p>
   </LegalPage>
 );
 

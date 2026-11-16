@@ -17,10 +17,10 @@ const CallToAction = ({
           {title}
         </h2>
         <p className="mx-auto mb-8 max-w-xl text-muted-foreground">{subtitle}</p>
-        <a href="tel:+18337086855">
+        <a href="tel:+18443972881">
           <Button size="lg" className="gap-2 bg-primary px-8 py-6 font-heading text-lg font-bold text-primary-foreground glow-primary hover:bg-primary/90">
             <Phone className="h-5 w-5" />
-            Call (833) 708-6855
+            Call (844) 397-2881
           </Button>
         </a>
       </div>
