@@ -51,7 +51,7 @@ const InternetPage = () => (
                 <p className="mb-1 font-heading text-lg font-semibold">{tier.label}</p>
                 <p className="mb-4 text-sm text-muted-foreground">{tier.desc}</p>
                 <p className="mb-4 font-heading text-lg font-bold text-accent">{tier.price}</p>
-                <a href="tel:+18443972881">
+                <a href="tel:+18338781737">
                   <Button className="w-full gap-2 bg-primary text-primary-foreground hover:bg-primary/90">
                     <Phone className="h-4 w-4" /> Get This Plan
                   </Button>
