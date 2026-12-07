@@ -44,11 +44,11 @@ const Header = () => {
 
         {/* Phone + CTA */}
         <div className="hidden items-center gap-4 lg:flex">
-          <a href="tel:+18338781737" className="flex items-center gap-2 text-sm font-semibold text-accent">
+          <a href="tel:+18552025091" className="flex items-center gap-2 text-sm font-semibold text-accent">
             <Phone className="h-4 w-4" />
-            (833) 878-1737
+            (855) 202-5091
           </a>
-          <a href="tel:+18338781737">
+          <a href="tel:+18552025091">
             <Button className="glow-primary bg-primary font-heading font-semibold text-primary-foreground hover:bg-primary/90">
               Call Now
             </Button>
@@ -76,11 +76,11 @@ const Header = () => {
               </Link>
             ))}
             <a
-              href="tel:+18338781737"
+              href="tel:+18552025091"
               className="mt-2 flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 font-heading font-semibold text-primary-foreground glow-primary"
             >
               <Phone className="h-4 w-4" />
-              Call (833) 878-1737
+              Call (855) 202-5091
             </a>
           </nav>
         </div>

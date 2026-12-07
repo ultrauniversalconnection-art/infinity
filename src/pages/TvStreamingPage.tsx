@@ -47,7 +47,7 @@ const TvStreamingPage = () => (
                     </li>
                   ))}
                 </ul>
-                <a href="tel:+18338781737">
+                <a href="tel:+18552025091">
                   <Button className="w-full gap-2 bg-primary text-primary-foreground hover:bg-primary/90">
                     <Phone className="h-4 w-4" /> Get This Plan
                   </Button>

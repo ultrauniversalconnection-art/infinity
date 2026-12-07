@@ -20,8 +20,8 @@ const Footer = () => {
               Connecting you with the best internet, TV & streaming deals from 50+ providers nationwide.
             </p>
             <div className="flex flex-col gap-2 text-sm">
-              <a href="tel:+18338781737" className="flex items-center gap-2 text-accent hover:text-accent/80">
-                <Phone className="h-3.5 w-3.5" /> (833) 878-1737
+              <a href="tel:+18552025091" className="flex items-center gap-2 text-accent hover:text-accent/80">
+                <Phone className="h-3.5 w-3.5" /> (855) 202-5091
               </a>
               <a href="mailto:support@infinitywificonnects.com" className="flex items-center gap-2 text-muted-foreground hover:text-foreground">
                 <Mail className="h-3.5 w-3.5" /> support@infinitywificonnects.com

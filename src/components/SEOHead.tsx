@@ -8,7 +8,7 @@ interface SEOHeadProps {
 
 const SEOHead = ({
   title = "Infinity WiFi Connects — Unlimited Connectivity Starts Here",
-  description = "Find the best internet, TV & streaming deals from 50+ providers. Call (833) 878-1737 for unbiased recommendations and fast activation across all 50 states.",
+  description = "Find the best internet, TV & streaming deals from 50+ providers. Call (855) 202-5091 for unbiased recommendations and fast activation across all 50 states.",
   path = "/",
 }: SEOHeadProps) => {
   const siteUrl = "https://infinitywificonnects.com";
